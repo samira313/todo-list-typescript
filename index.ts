@@ -58,7 +58,7 @@ class ToDoApp {
 
     // Render tasks in the UI
     private renderTasks() {
-        this.taskList.innerHTML = ""; // Clear existing list
+        this.taskList.innerHTML = "";  // Clear existing list
 
         this.tasks.forEach(task => {
             const li = document.createElement("li");
